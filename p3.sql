@@ -1,0 +1,7 @@
+USE home_work3;
+
+SELECT
+    id,
+    `date`,
+    UNIX_TIMESTAMP(`date`) AS timestamp_seconds
+FROM orders;
